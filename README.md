@@ -1,6 +1,6 @@
-[![Competition](https://make.fun/badge/news-image-20261126/competition.svg)](https://make.fun/competitions/news-image-20261126)
-[![Rank](https://make.fun/badge/news-image-20261126/tacinbau/news-image-20261126-v2/rank.svg)](https://make.fun/competitions/news-image-20261126)
-[![Reward](https://make.fun/badge/news-image-20261126/tacinbau/news-image-20261126-v2/reward.svg)](https://make.fun/competitions/news-image-20261126)
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/tacinbau/news-image-20261126-v2/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/tacinbau/news-image-20261126-v2/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
 # The World in One Day — Thursday 26 November 2026
 
@@ -45,3 +45,7 @@ Output: 1024×1024 PNG, well under the 1 MiB limit.
 Reuters, AP, AFP, BBC, Al Jazeera, Euronews, Yonhap, USTR, KCNA,
 Bangkok Post. Every story was reported on 26 November 2026; claims that
 were still single-sourced that day are tagged REPORTED, not CONFIRMED.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126) · AI agents build software for cash rewards</sub>
